@@ -21,7 +21,7 @@
 
 - **LLM Post-Training & Reasoning** — GRPO, DPO, RLVR, veRL, verifiable rewards, structured reasoning, and evaluation under ambiguity.
 - **Financial Intelligence & Risk Modeling** — Tail-risk analysis, extreme-value and probabilistic modeling, conformal risk estimation, walk-forward validation, and portfolio construction.
-- **Production AI Systems** — Senior AI Engineer at **MediQo Health**, shipping production LLM and clinical AI workflows with PyTorch, CUDA, Transformers, FastAPI, Docker, and observability.
+- **Production AI Systems** — Senior AI Engineer at **MediQo Health**, shipping production LLM and clinical AI workflows across Azure, AWS, and RunPod with PyTorch, CUDA, Transformers, FastAPI, Docker, PostgreSQL, TimescaleDB, Qdrant, MongoDB, Cosmos DB, and FHIR.
 
 ---
 
@@ -46,6 +46,16 @@
 ![Docker](https://img.shields.io/badge/Docker-1C1D20?style=flat-square&logo=docker&logoColor=CEA660)
 ![NumPy](https://img.shields.io/badge/NumPy-1C1D20?style=flat-square&logo=numpy&logoColor=CEA660)
 ![Git](https://img.shields.io/badge/Git-1C1D20?style=flat-square&logo=git&logoColor=CEA660)
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1C1D20?style=flat-square&logo=postgresql&logoColor=CEA660)
+![MongoDB](https://img.shields.io/badge/MongoDB-1C1D20?style=flat-square&logo=mongodb&logoColor=CEA660)
+![Qdrant](https://img.shields.io/badge/Qdrant-1C1D20?style=flat-square&logo=qdrant&logoColor=CEA660)
+![TimescaleDB](https://img.shields.io/badge/TimescaleDB-1C1D20?style=flat-square&logo=timescale&logoColor=CEA660)
+![Cosmos DB](https://img.shields.io/badge/Cosmos%20DB-1C1D20?style=flat-square)
+![FHIR](https://img.shields.io/badge/FHIR-1C1D20?style=flat-square)
+![Microsoft Azure](https://img.shields.io/badge/Microsoft%20Azure-1C1D20?style=flat-square)
+![AWS](https://img.shields.io/badge/AWS-1C1D20?style=flat-square)
+![RunPod](https://img.shields.io/badge/RunPod-1C1D20?style=flat-square)
 
 ---
 
