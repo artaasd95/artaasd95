@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="308" viewBox="0 0 840 308" role="img" aria-labelledby="card-title card-desc">
+<title id="card-title">Recent public activity — Arta Asadi</title>
+<desc id="card-desc">Recently updated public repositories: RADA (Nov 2026), wn-cardealer-chatbot (Sep 2026), datetime-llm-skill (Sep 2026), SLM-skills (Aug 2026).</desc>
+<rect x="0.5" y="0.5" width="839" height="307" rx="10" fill="#FAF9F6" stroke="#E2DFD6" stroke-width="1"/>
+<circle cx="35.5" cy="29" r="3.5" fill="#90692E"/>
+<text x="48" y="33" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" letter-spacing="1.8" fill="#90692E">RECENT PUBLIC ACTIVITY</text>
+<text x="808" y="33" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" letter-spacing="0.8" fill="#7A7D86">SYNCED WEEKLY · GITHUB</text>
+<line x1="32" y1="54" x2="808" y2="54" stroke="#E8E5DD" stroke-width="1"/>
+<text x="32" y="80" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#1C1D20">RADA</text>
+<text x="808" y="80" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#5A5E69">Python · ★ 1 · Nov 2026</text>
+<text x="32" y="99" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" fill="#5A5E69">Risk-Aware Decision Agent</text>
+<line x1="32" y1="114" x2="808" y2="114" stroke="#ECEAE3" stroke-width="1"/>
+<text x="32" y="140" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#1C1D20">wn-cardealer-chatbot</text>
+<text x="808" y="140" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#5A5E69">Python · Sep 2026</text>
+<text x="32" y="159" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" fill="#5A5E69">Public repository</text>
+<line x1="32" y1="174" x2="808" y2="174" stroke="#ECEAE3" stroke-width="1"/>
+<text x="32" y="200" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#1C1D20">datetime-llm-skill</text>
+<text x="808" y="200" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#5A5E69">Python · ★ 1 · Sep 2026</text>
+<text x="32" y="219" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" fill="#5A5E69">Simple skill to receive datetime and calendar for Agents</text>
+<line x1="32" y1="234" x2="808" y2="234" stroke="#ECEAE3" stroke-width="1"/>
+<text x="32" y="260" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#1C1D20">SLM-skills</text>
+<text x="808" y="260" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#5A5E69">Aug 2026</text>
+<text x="32" y="279" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" fill="#5A5E69">Agent skills for small and local models</text>
+</svg>

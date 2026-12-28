@@ -1,0 +1,38 @@
+name: Sync README activity card
+
+on:
+  schedule:
+    # Every Monday 06:00 UTC (09:30 Asia/Tehran)
+    - cron: "0 6 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-activity-card
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Regenerate activity card SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/sync_activity_card.py
+
+      - name: Commit and push if the card changed
+        run: |
+          if [ -z "$(git status --porcelain -- assets/activity-dark.svg assets/activity-light.svg)" ]; then
+            echo "Activity card unchanged; nothing to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/activity-dark.svg assets/activity-light.svg
+          git commit -m "Sync README activity card (public GitHub activity and ORCID)"
+          git push
