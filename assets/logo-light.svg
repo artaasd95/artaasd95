@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" fill="none">
+  <title>AA Monogram — Arta Asadi</title>
+  <rect width="120" height="120" fill="none"/>
+  <!-- Architectural hexagonal frame echoing banner geometry -->
+  <polygon points="60,8 106,34 106,86 60,112 14,86 14,34" stroke="#90692E" stroke-width="2" fill="none"/>
+  <polygon points="60,15 100,38 100,82 60,105 20,82 20,38" stroke="#90692E" stroke-width="0.9" stroke-opacity="0.45" fill="none"/>
+  <!-- First A (left, crisp structural leg) -->
+  <path d="M31 82 L49 36 L67 82" stroke="#1C1D20" stroke-width="4.5" stroke-linecap="square" stroke-linejoin="miter"/>
+  <line x1="38.5" y1="67" x2="59.5" y2="67" stroke="#1C1D20" stroke-width="3.2"/>
+  <!-- Second A (interlocked right, champagne-gold accent) -->
+  <path d="M53 82 L71 36 L89 82" stroke="#90692E" stroke-width="4.5" stroke-linecap="square" stroke-linejoin="miter"/>
+  <line x1="60.5" y1="67" x2="81.5" y2="67" stroke="#90692E" stroke-width="3.2"/>
+</svg>
